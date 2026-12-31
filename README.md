@@ -1,9 +1,9 @@
-<a href="https://github.com/YOUR_USERNAME"><img src="./assets/banner.svg" width="100%" alt="Pixel art of Lokesh coding at night with a cat, a coffee and a rubber duck"></a>
+<a href="https://github.com/LokeshSaipureddi"><img src="./assets/banner.svg" width="100%" alt="Pixel art of Lokesh coding at night with a cat, a coffee and a rubber duck"></a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-6A5AA8?style=for-the-badge"></a>
   <a href="mailto:YOUR_EMAIL"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-FF7A90?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories"><img alt="My repos" src="https://img.shields.io/badge/My%20repos-2D2456?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/LokeshSaipureddi?tab=repositories"><img alt="My repos" src="https://img.shields.io/badge/My%20repos-2D2456?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 <h2 align="center">🤓 About me</h2>
@@ -21,7 +21,10 @@ If you like curious people, long tangents and "wait, but *how* does it work?", *
 <p align="center"><sub>For planning purposes only. I'll be inside.</sub></p>
 
 <!--WEATHER-->
-<p align="center">Checking the sky...</p>
+<table align="center">
+<tr><th>Sky</th><th>Temperature</th><th>Sunrise</th><th>Sunset</th><th>Humidity</th></tr>
+<tr><td>☀️ clear</td><td>36°F / 2°C</td><td>7:24 AM</td><td>5:10 PM</td><td>69%</td></tr>
+</table>
 <!--/WEATHER-->
 
 ## 🧐 More about me
@@ -74,4 +77,4 @@ If you like curious people, long tangents and "wait, but *how* does it work?", *
 
 <p align="center">Thanks for scrolling all the way down. You're officially one of us. 🖖</p>
 
-<p align="center"><sub><!--REFRESH-->Last refresh: waiting for first run<!--/REFRESH--></sub></p>
+<p align="center"><sub><!--REFRESH-->Last refresh: Thursday, December 31 at 10:16 AM EST<!--/REFRESH--></sub></p>
