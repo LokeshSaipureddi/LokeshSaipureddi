@@ -23,7 +23,7 @@ If you like curious people, long tangents and "wait, but *how* does it work?", *
 <!--WEATHER-->
 <table align="center">
 <tr><th>Sky</th><th>Temperature</th><th>Sunrise</th><th>Sunset</th><th>Humidity</th></tr>
-<tr><td>☁️ cloudy</td><td>40°F / 4°C</td><td>7:24 AM</td><td>5:10 PM</td><td>41%</td></tr>
+<tr><td>☀️ clear</td><td>26°F / -3°C</td><td>7:24 AM</td><td>5:11 PM</td><td>68%</td></tr>
 </table>
 <!--/WEATHER-->
 
@@ -77,4 +77,4 @@ If you like curious people, long tangents and "wait, but *how* does it work?", *
 
 <p align="center">Thanks for scrolling all the way down. You're officially one of us. 🖖</p>
 
-<p align="center"><sub><!--REFRESH-->Last refresh: Thursday, December 31 at 06:32 PM EST<!--/REFRESH--></sub></p>
+<p align="center"><sub><!--REFRESH-->Last refresh: Friday, January 01 at 01:47 AM EST<!--/REFRESH--></sub></p>
